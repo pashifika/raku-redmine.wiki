@@ -1,3 +1,12 @@
+## Configs file
+
+if app is not run, please create it
+- MacOS: ~/.raku-redmine
+- Windows: (you run directory)/configs
+
+and add custom_fields.json file to the above directory.
+※ Please have the redmine site administrator create the custom_fields.json file.
+
 ## Toolbar
 
 - ![Add](https://raw.githubusercontent.com/fyne-io/fyne/6c35798dfe076cd244b66f3f44736e0d68f733c8/theme/icons/content-add.svg) 
