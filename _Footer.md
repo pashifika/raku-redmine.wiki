@@ -4,7 +4,7 @@ if app is not run, please create it
 - MacOS: ~/.raku-redmine
 - Windows: (you run directory)/configs
 
-and add custom_fields.json file to the above directory.
+and add **custom_fields.json** file to the above directory.
 
 ※ Please have the redmine site administrator create the custom_fields.json file.
 
